@@ -1,4 +1,4 @@
-## Additional Detail
+## Additional Details
 
 1. Users are allowed to view a list of available polls.
 2. Users are allowed to viewing or modifying a submission before the closing date.
