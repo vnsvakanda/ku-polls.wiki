@@ -1,3 +1,5 @@
+## Additional Detail
+
 1. Users are allowed to view a list of available polls.
 2. Users are allowed to viewing or modifying a submission before the closing date.
 3. Users are allowed to add unlimited questions and choices to the polls.
