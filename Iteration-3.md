@@ -1,1 +1,2 @@
-Goal: The goal is to create a web application that allows users to log in using their username and password and can log out. New users can create their own account. Ensure that voting on the web application will require logging in. Change the domain model such that each user only has one vote every poll.
+## Goal
+The goal is to create a web application that allows users to log in using their username and password and can log out. New users can create their own account. Ensure that voting on the web application will require logging in. Change the domain model such that each user only has one vote every poll.
